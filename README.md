@@ -1,5 +1,25 @@
 
 
+---
+
+## New in the plan — what's in PLAN.md
+
+The [full plan](PLAN.md) was updated on Dec 6, 2026 with new sections. Short summaries:
+
+- **Contact** — The project lives at https://github.com/sbhuiyan20/mine-for-good — ask questions by opening an Issue. No email is published yet. [Read it in PLAN.md](PLAN.md#contact--how-to-reach-us)
+- **FAQ** — Will mining damage your laptop? How much will you earn? Is it safe? Will it slow your computer? Do you need to buy anything? Can you mine ETH? Can you stop anytime? [Read it in PLAN.md](PLAN.md#faq--questions-everyone-asks)
+- **Roadmap** — Phase 0 done Dec 6, 2026; Phase 1 Jan 2027; Phase 2 Feb–Mar 2027; Phase 3 Apr–Jun 2027; Phase 4 Jul–Dec 2027. [Read it in PLAN.md](PLAN.md#roadmap-with-target-dates)
+- **About** — Started by founder Shaminuzzaman Bhuiyan, a UX researcher and AI developer in New York. [Read it in PLAN.md](PLAN.md#about--who-is-behind-it)
+- **How donations are used** — Donations and mining earnings go first to the central treasury, then to charity payouts, workshops and learning materials, and running costs. [Read it in PLAN.md](PLAN.md#how-donations-are-used)
+- **Costs and calculator** — No joining fee, no minimum, no contract; electricity is the main cost, and the dashboard calculator shows whether to mine, pause, or switch. [Read it in PLAN.md](PLAN.md#costs-and-calculator)
+- **Risks and disclaimer** — Not financial advice and no guaranteed returns; crypto prices and mining difficulty change daily, and mining adds heat and wear to your device. [Read it in PLAN.md](PLAN.md#risks-and-disclaimer)
+- **Community** — No Discord, Telegram, or WhatsApp group yet; join through GitHub Issues, with free workshops in Bangla and English planned. [Read it in PLAN.md](PLAN.md#community--where-to-join)
+- **Transparency report** — The first quarterly report is targeted for Apr–Jun 2027; $0 has been donated so far. [Read it in PLAN.md](PLAN.md#transparency-report--first-one)
+- **Bangla version** — Workshops and guides are in Bangla and English, and a Bangla version of the demo page is planned. [Read it in PLAN.md](PLAN.md#bangla-version)
+- **Sign-up** — A working sign-up form on the demo page for lenders, donors, browser miners, volunteers, and charity partners. [Read it in PLAN.md](PLAN.md#sign-up--working-form)
+- **Testimonials** — None yet — the project is new. [Read it in PLAN.md](PLAN.md#testimonials--early-supporters)
+
+
 ## Collaboration with big tech companies
 
 We are seeking collaboration — cloud credits, tools, training, and ad credits for education and our dashboard — not for mining. See the full detail in [PLAN.md](PLAN.md#collaboration-with-big-tech-companies).
