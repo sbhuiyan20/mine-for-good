@@ -1,3 +1,49 @@
+
+
+## Collaboration with big tech companies
+
+We are seeking collaboration — cloud credits, tools, training, and ad credits for education and our dashboard — not for mining. See the full detail in [PLAN.md](PLAN.md#collaboration-with-big-tech-companies).
+
+- **Google for Nonprofits:** Ad Grants up to $10,000/month, free Workspace, YouTube Nonprofit. Requires 501(c)(3).
+- **Microsoft for Nonprofits:** free Microsoft 365 up to 300 users, Azure credits $2,000-$3,500/year, AI for Earth / Accessibility / Humanitarian.
+- **Meta for Nonprofits:** 0% fee on donations, ad credits, Llama Impact Grants.
+- **AWS for Nonprofits:** Imagine Grant up to $200,000 cash + $100,000 credit for AI, Nonprofit Credit $1,000-$5,000/year. Important: AWS credits do NOT cover cryptocurrency mining — only website/dashboard/education.
+- **NVIDIA Inception:** free AI startup program, cloud credits, GPU pricing, training.
+- **Intel Liftoff and AMD AI Developer Program:** cloud credits and training.
+- **Others:** Salesforce Nonprofit Cloud, TechSoup.
+
+Note: Most programs need a registered 501(c)(3) first. We are not yet registered, so no partnership is promised yet. Our ask is for cloud/tools/training/ad credits for education and the dashboard, not for mining.
+
+## Using digital technology and detailed realistic solutions
+
+See the full detail in [PLAN.md](PLAN.md#using-digital-technology-and-detailed-realistic-solutions).
+
+**Digital technology:** Earnify / MinotaurX web mining, XMRig / NBMiner GPU mining, AI Scout checking WhatToMine and pools every 30 min, live dashboard with hashrate / power / temperature / electricity cost, DOGE / BTC / LTC wallets — public addresses only, GitHub open-source.
+
+**Realistic solutions:**
+
+- NYC electricity is 37-42c/kWh, so most home mining loses money — Scout tells you to pause.
+- GPUs cannot mine BTC / ETH / DOGE / LTC directly, so mine a profitable GPU coin and convert.
+- Browser mining earns pennies, so use it for learning.
+- New coins lose value fast, so Scout only flags coins with real pool and exchange volume and profit over $0.50/day.
+- Lenders worry about wear, so set max power and auto-pause on heat.
+- Donors worry about trust, so 501(c)(3), receipts, and a quarterly report.
+
+## Our stand with crypto community
+
+We stand with the crypto community for decentralization, learning, transparency, and giving back. Crypto should be for everyone, not just those who can buy expensive hardware. We stand for open source, honest math, no hidden mining, and helping each other learn. We stand against scams, hype, guaranteed returns, and taking compute without consent. See the full detail in [PLAN.md](PLAN.md#our-stand-with-crypto-community).
+
+## Project partners
+
+No formal partnerships confirmed yet — we will only list a partner once they agree. Technology we use (not formal partnerships): Earnify open-source, zpool mining pool, WhatToMine / hashrate.no data, GitHub. Partners we are seeking: mining pools, crypto exchanges, wallet providers, big tech (Google, Microsoft, Meta, AWS, NVIDIA, Intel, AMD), universities / schools, charities, and community groups. See the full detail in [PLAN.md](PLAN.md#project-partners).
+
+## Company logo
+
+Mine for Good logo — a glowing neon pickaxe forming a heart, with a Dogecoin-style coin, deep navy background, rainbow aurora pink / magenta / cyan, text "MFG". Use this logo as the company logo on the demo website, in the menu bar, and in the GitHub README. See the full detail in [PLAN.md](PLAN.md#company-logo-and-cryptocurrency-visualization).
+
+## Cryptocurrency visualization
+
+On the demo website, show a live cryptocurrency visualization — animated coins (BTC, ETH, DOGE, LTC), a simple chart showing hashrate, shares, and estimated DOGE earned, and a visual flow of how crypto moves: GPU → Pool → New Crypto → Treasury → Payout. Keep it visual, simple, and honest — no fake prices, no guaranteed returns. See the full detail in [PLAN.md](PLAN.md#company-logo-and-cryptocurrency-visualization).
 # mine-for-good
 
 Ethical, opt-in crypto mining for charity — AI scout agents, borrowed GPU lending with profit-share, and browser mining demo. No cryptojacking, no hidden mining.
