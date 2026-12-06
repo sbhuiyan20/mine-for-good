@@ -288,9 +288,42 @@ We do not borrow crypto from your wallet. We do not take your DOGE, BTC, or any 
 **In one line:** You lend power, we mine new crypto with it, all new crypto adds up in the treasury first, then you are paid for your power. Your old crypto is never touched.
 
 ## How to sign up
-Simple, no pressure, opt-in only.
+Simple, no pressure, opt-in only. Choose the option that fits you.
 
-**For lenders — lend your GPU / CPU:**
+**Various sign-up options:**
+
+**1. Sign up as a Lender — lend GPU / CPU / ASIC**
+- Lend GPU (gaming PC), lend CPU (laptop / desktop), or lend ASIC (Scrypt for DOGE/LTC, SHA-256 for BTC)
+- Options: lend part-time (evenings only), lend full-time, lend on weekends only, lend for 1 week trial
+- Payout choice: DOGE or BTC
+
+**2. Sign up as a Donor**
+- One-time donation, monthly donation, anonymous donation, or donate-your-mining-payout
+- Donate DOGE, BTC, or LTC
+- Donate any amount, no minimum for browser mining
+
+**3. Sign up as a Browser Miner — no account needed**
+- Instant start, no signup, no email
+- Or create an optional account to track your total contribution over time
+
+**4. Sign up as a Volunteer / Student**
+- Workshops, Bangla translation, testing the demo, community support, building Scout agent, social media help
+- Options: 1 hour a week, 5 hours a week, one workshop only
+
+**5. Sign up as a Charity Partner**
+- Receive payouts, share impact stories, join quarterly report
+
+**6. Sign up as a Learner**
+- Join free workshops, get guides in Bangla and English, learn wallet safety and mining basics
+
+**How to sign up — by method:**
+- Sign up with email
+- Sign up with GitHub
+- Sign up with Google
+- Sign up with wallet — connect your DOGE / BTC wallet address only, no private key
+- Sign up anonymously — no name, no email, just participate
+
+Steps for lenders:
 1. Get a wallet first, if you do not have one. Download a DOGE wallet or BTC wallet, write down your seed phrase on paper, keep it safe. Never share it.
 2. Tell us you want to lend. Send us your public payout wallet address only — never your private key. Tell us your GPU / CPU model and your electricity rate.
 3. We send you the miner setup and the Scout calculator. You set max power %, hours, and your payout choice: DOGE or BTC.
