@@ -234,6 +234,18 @@ Fairness is at the heart of Mine for Good.
 - Fair for everyone: no hype, no guaranteed returns, no "free money" promises. Honest math, honest earnings, honest reporting.
 - Fair pay, fair play, fair share — for all.
 
+## Give buyers a dream of doing right things
+For everyone who buys in — donors, lenders, supporters, participants — this is the dream:
+
+Dream of doing right, even when no one is watching.
+Dream of a world where your spare laptop helps a student learn, where your idle GPU helps a family, where your small donation helps a community.
+Dream of learning crypto the honest way, and teaching someone else after you.
+Dream of a future where technology is not just for profit, but for kindness, for fairness, for good.
+
+You are not just buying into a project. You are buying into a belief: that small people can do big good, that doing right is worth it, and that your choice matters.
+
+Hold that dream. Lend a little. Learn a lot. Give with every hash.
+
 ## What we are building
 
 ### 1. Opt-in browser mining demo (Done — Phase 0)
