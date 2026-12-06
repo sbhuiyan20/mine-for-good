@@ -1,0 +1,377 @@
+# Mine for Good — Full Plan
+
+## Mission
+Build a social nonprofit that stands with the crypto movement by teaching people how blockchain mining really works, and by turning idle, *voluntarily lent* compute into small, transparent donations for charity — without stealing compute, without ruining electricity bills, and without promising profit that doesn't exist.
+
+Owner: Shaminuzzaman Bhuiyan — GitHub: sbhuiyan20
+Status: Demo built, plan v1 — Dec 6, 2026
+Charity DOGE wallet: Hidden — owner only, not published in this public plan. All profit adds up into this wallet.
+Treasury rule: All profit adds up into the owner's private charity DOGE wallet. All mining payouts, browser mining earnings, and donations accumulate first in that wallet. Any splits — lender share, charity use, costs — are paid out transparently from this wallet, with totals shown without publishing the full address.
+Commission rule: Private — owner only. The owner's commission stays in the wallet he gave. It is kept in that wallet, it adds up there, and it is not paid out to anyone else. Do not reveal the commission rate or amount to lenders.
+
+## Vision
+A world where anyone — even with no money, no rig, and no technical background — can learn how crypto really works, participate safely, and turn spare, idle compute into real help for their community.
+
+Crypto should not be only for people who can buy a $5,000 ASIC or pay for expensive electricity. It should be a tool for learning, inclusion, and giving. Mine for Good exists to make that true, honestly and transparently.
+
+We will be known not for how much we mine, but for how clearly we teach, how openly we report, and how fairly we share.
+
+## Social Impact
+This is a social impact project first, a mining project second.
+
+**1. Financial and digital literacy**
+Teach low-income families, students, and newcomers in plain language — in Bangla and English — what Bitcoin, Ethereum, Dogecoin, and Litecoin actually are, what they are not, and how scams work. No hype, no guaranteed returns, no paid verification.
+
+Goal: free workshops and short videos that help 100 people in the first year set up a wallet safely, read a profitability calculator, and spot a cloud-mining scam.
+
+**2. Inclusion without expensive hardware**
+Use what people already have — a laptop, a borrowed GPU, a browser — to participate. No one needs to buy a rig to learn. The opt-in browser demo lets anyone contribute 5 minutes of CPU and see exactly where it goes.
+
+Goal: 500 demo participants in year one, all opt-in, all with visible charity wallet totals.
+
+**3. Transparent charity**
+Every coin mined for charity goes to a public wallet anyone can check on the blockchain explorer. Every payout is listed. No hidden fees, no private charity wallet.
+
+Goal: publish a quarterly transparency report — mined, received, donated, spent — even if the amounts are small. Small and honest beats big and hidden.
+
+**4. Reuse, not waste**
+Use idle compute that would otherwise sit unused, instead of buying new hardware. Encourage lenders to use existing gaming PCs and old GPUs, set power limits, and pause when electricity is expensive. This also teaches energy awareness — in NYC, the agent will often say "pause, you are losing money."
+
+Goal: 0 new ASICs bought for the nonprofit in year one. All mining uses existing or borrowed hardware.
+
+**5. Community and trust**
+Build a community where people help each other, share what they learned, and hold the project accountable. The nonprofit does not take custody of lenders' funds, does not sell mining contracts, and does not promise income.
+
+Impact is measured in people taught, scams avoided, wallets verified, and dollars donated transparently — not in hashrate.
+
+## Tax — donating crypto
+This is general education, not tax advice. Talk to a CPA before you file.
+
+**For donors in the US:**
+- Donating crypto directly to a qualified US nonprofit — a 501(c)(3) — can be more tax-efficient than selling it first and donating cash.
+- If you held the crypto for more than 1 year and donate it directly: you generally do not pay capital gains tax on the appreciation, and you may deduct the fair market value on the day of donation if you itemize.
+- If you held it for 1 year or less: your deduction is generally limited to your cost basis (what you paid), not the current value.
+- If you sell first, then donate cash: you pay capital gains on the sale, then donate what's left. Direct donation avoids that sale step.
+- You need a receipt from the nonprofit with the date, amount, and coin. For donations over $500, the IRS generally requires Form 8283. For donations over $5,000, you generally need a qualified appraisal, except for some publicly traded crypto — check current IRS rules with your CPA.
+- You must itemize to claim it. If you take the standard deduction, you generally cannot claim it separately.
+
+**Important for Mine for Good:**
+- Donations are only tax-deductible in the US if Mine for Good is a registered 501(c)(3). Right now it is not yet registered, so do not promise donors a tax deduction yet.
+- Steps to make donations deductible: register the nonprofit, get an EIN, file Form 1023 with the IRS, get 501(c)(3) status, then use a crypto donation platform like The Giving Block or Engiven, or accept directly to the treasury wallet and issue receipts.
+- For the nonprofit receiving crypto: record the fair market value on receipt, report it, and decide when to convert to USD for charity use. Keep records of every donation and payout.
+- For lenders: mining income is generally taxable as ordinary income at fair market value when received, in the US. Lenders should keep records and talk to a CPA. Donating their payout to charity may also be deductible if they donate to a 501(c)(3).
+
+**For donors outside the US:** rules are different by country. Do not assume US rules apply.
+
+**Do not promise:** No guaranteed tax saving, no specific dollar amount, no "tax-free" claim. Always say "check with your CPA."
+
+## Perks — detailed, by group
+
+### For lenders (people who lend GPU / CPU)
+- Payout per private agreement, in DOGE by default, or BTC if they choose. Paid from the treasury wallet, with amount, date, and transaction hash.
+- Personal dashboard: live hashrate, shares, earnings, power, temperature, electricity cost estimate, and net profit / loss.
+- Full control: set max power %, set hours, pause anytime, change payout wallet anytime, no lock-in.
+- Early access to Scout alerts: best coin to mine right now for their hardware and electricity rate.
+- Free workshops: how mining works, how to read a calculator, how to spot scams, wallet safety.
+- Tax record: a simple yearly summary of what they were paid, to give to their CPA. Mining income is generally taxable — we do not do their taxes, we give them the record.
+- Community recognition (optional, opt-in only): Lender badge, Lender of the Month, name on the community page. Anonymous by default.
+- Donate-your-payout option: they can donate their payout to charity in one click, and get a receipt if the nonprofit is 501(c)(3) at that time.
+- No fees to join, no minimum hashrate, no contract. They can stop anytime and still get paid for what they already earned.
+
+### For crypto donors
+- Donate directly in DOGE, BTC, LTC — no need to sell first.
+- Receipt for every donation, with date, coin, amount, and fair market value.
+- Transparency: quarterly report showing total received, total donated, total spent, and lender payouts paid (totals only, no private addresses).
+- Tax benefit, once 501(c)(3) status is approved: direct donation of crypto held over 1 year may avoid capital gains and be deductible if you itemize. See Tax section. We do not promise a specific saving.
+- Anonymous donation option: donate without your name on any public list.
+- Impact updates: short quarterly update on what the donations funded — workshops, charity payouts, community help.
+- No minimum donation for browser mining — even 5 minutes of CPU counts as a contribution, and you see it on the dashboard.
+
+### For browser miners / participants
+- No install, no signup to try the demo. One toggle, opt-in only.
+- CPU control: 10% / 20% / 50%, default 20%. Auto-pause on tab hidden, offline, low battery.
+- Live dashboard: status, hashrate, time, shares, estimated DOGE.
+- Learn by doing: see how mining, pools, and wallets actually work, in plain language.
+- No account, no email required for the demo. No hidden mining after you leave.
+
+### For volunteers and students
+- Free training: mining basics, wallet safety, AI Scout basics, GitHub basics.
+- Certificate of participation for workshops and volunteer hours, on request.
+- Hands-on roles: help run workshops, translate materials to Bangla, test the demo, help with community support.
+- Portfolio: volunteers who help build the Scout agent, dashboard, or docs can list the open-source work on GitHub.
+
+### For charity partners
+- Transparent payouts: amount, date, and record for every payout.
+- No fees taken from a direct charity payout, except network fees.
+- Quarterly impact report they can share with their own donors.
+
+## Departments — detailed
+
+### 1. Mining Operations
+Purpose: keep mining running safely and honestly.
+- Manage lenders, pools, hardware list, and uptime.
+- Track shares / hashrate per lender, calculate payouts.
+- Set power limits, pause rules, and safety checks.
+- Tools: mining pools, dashboards, power meters.
+- Metrics: total hashrate, total mined, uptime, lender count, pause rate in NYC.
+
+### 2. AI Agents / Tech
+Purpose: build the Scout, Calculator, and Reporter, plus the demo and dashboard.
+- Scout: watch WhatToMine, pools, new coins every 30 min.
+- Calculator: hardware + electricity rate = mine / pause / switch.
+- Reporter: public dashboard, no private keys, read-only wallets.
+- Demo page, GitHub repo, and website maintenance.
+- Tools: GitHub, Earnify, zpool, public APIs.
+- Metrics: alerts sent, correct calls, dashboard uptime, demo participants.
+
+### 3. Charity & Donations
+Purpose: make sure every coin for charity actually reaches charity.
+- Manage the treasury wallet (hidden, owner only), payouts, and receipts.
+- Choose charity partners, verify them, and report what was funded.
+- Handle donor receipts and donor wall (opt-in, anonymous by default).
+- Metrics: total donated, charities helped, payout time, donor count.
+
+### 4. Finance & Tax
+Purpose: keep the money clean and reported.
+- Bookkeeping: every donation, mining payout, lender payout, and expense, with date and fair market value.
+- Tax: 501(c)(3) filing, Form 1023, EIN, yearly filings, Form 8283 help, CPA liaison.
+- Budget: no spending without a record. Quarterly financial report.
+- Metrics: books closed on time, filings on time, audit-ready records.
+
+### 5. Legal & Compliance
+Purpose: stay legal and protect people.
+- Nonprofit registration, terms, privacy, consent forms.
+- No cryptojacking, no hidden mining, no guaranteed returns — enforce the ethics rules.
+- Scam prevention: review all offers, pools, and partners before we use them.
+- Data: no private keys in agents, no lender wallet addresses published.
+- Metrics: zero hidden-mining complaints, all partners vetted, terms up to date.
+
+### 6. Education & Community
+Purpose: teach people, in Bangla and English, in plain language.
+- Workshops, short videos, guides: wallet setup, mining basics, scam spotting, tax basics.
+- Community support: answer questions, help new lenders and donors, translate materials.
+- Goals: 100 people taught in year one, 500 demo participants in year one.
+- Metrics: workshops held, people taught, questions answered, materials in Bangla and English.
+
+### 7. Marketing & Outreach
+Purpose: tell the honest story, without hype.
+- GitHub, social posts, transparency reports, demo sharing.
+- Donor and lender outreach, charity partner outreach.
+- Rules: no "free BTC" claims, no guaranteed returns, no paid verification promises.
+- Metrics: GitHub stars, demo visits, workshop signups, press / community mentions.
+- There is no cheap, profitable mining rig you can run at home in New York City on Con Edison (37–42¢/kWh). Most miners only break even at 3–7¢/kWh.
+- BTC is SHA-256, ASIC-only. ETH cannot be mined at all since The Merge, Sep 15, 2022 — it is proof-of-stake now.
+- DOGE + LTC are Scrypt, merged-mined together, ASIC-only. GPU cannot compete.
+- GPU mining in 2026 is for other coins: Kaspa, Ravencoin, Ergo, Ethereum Classic, Pearl, Quantus, etc. — $0.50–$2.00/day per GPU at best, often negative in NYC.
+- CPU mining is for Monero (RandomX) and similar coins — pennies per day.
+- Browser mining is ~200 H/s on a laptop, ~$0.01/day, vs ~6,300 H/s with XMRig on the same laptop.
+- AI agents cannot create hashrate. They can scout, calculate, and coordinate — they cannot mine by themselves.
+
+This project is educational and charitable first. Mining income is a demo, donations are the real funding.
+
+## Privacy Assurance — your rights and our policy
+
+We will not breach your privacy rights. This is our promise to every visitor, lender, donor, and participant:
+
+**What we do NOT collect or do:**
+- We do not ask for your private key, seed phrase, password, or any secret. Never share those with us or anyone.
+- We do not collect your full wallet address and publish it. Your payout wallet address is private, owner + you only, and is never shown publicly.
+- We do not track your location, browse your files, or sell your data to anyone.
+- We do not run mining on your device without your explicit opt-in. No hidden mining, no background mining after you leave.
+- We do not share your name, email, or any personal information with third parties without your explicit permission. Anonymous by default.
+
+**What we DO collect, only with your consent:**
+- If you lend GPU: your hashrate, shares, earnings, power and temperature — only to calculate your payout and show you your dashboard.
+- If you donate: your donation amount, coin, and date — only to give you a receipt and a transparency report.
+- If you use the demo: your session hashrate and time — only while you are on the page, and only to show you your contribution.
+
+**Your rights:**
+- You can pause or stop anytime, and delete your participation. Stopping mining stops all collection from your device.
+- You can ask us to delete your payout wallet address and your dashboard data. We will delete it, except for records we must keep by law for tax / accounting, which we will tell you about.
+- You can use the demo anonymously, with no account and no email.
+- You can ask what data we hold about you, and we will tell you in plain language.
+- You are in control of your own wallet. We never take custody of your private key. You can change your payout wallet anytime.
+
+**Policy:**
+- This project follows the principles of GDPR and CCPA: consent before collection, minimum data only, purpose limited to the service you asked for, and no sale of personal data.
+- All public reporting uses totals only, with no names, no wallet addresses, and no personal details, unless you explicitly opt in to be named.
+- If we ever change this policy, we will update this plan and the demo page, and we will not apply a new use of your data without asking you first.
+
+If you ever feel your privacy was breached, tell us and we will investigate and fix it.
+
+## Catchy phrases
+- Lend a little CPU. Learn how mining really works.
+- Mine for Good. Give with every hash.
+- Your spare power. Their brighter future.
+- Small hash. Big heart.
+- Turn idle into impact.
+- Crypto with a conscience.
+- No rig. No hype. Just help.
+- Every share counts. Every coin helps.
+- Learn crypto. Lend crypto. Love crypto.
+- Power that gives back.
+
+## Sentimental value
+This project is personal. It is not just about coins or computers.
+
+It is about a son living with his parents, both over 60, in a rented home, watching the electricity bill and wondering how to help more with less. It is about families who do not have much, but still want to give. It is about learning something new, together, and turning what you already have — a laptop, a few minutes, a little curiosity — into something kind.
+
+Every hash is a small act of care. Every share is a quiet "I am here, I want to help." Every coin that adds up in the treasury is proof that small people, with small power, can still do big good.
+
+We do not promise riches. We promise honesty, learning, and a community that remembers why we started: to stand with each other, to teach each other, and to give — even when we do not have much to give.
+
+If you lend your CPU for five minutes, you are not just mining. You are saying: my spare time matters, my help matters, and someone else's future matters.
+
+That is the sentimental value. That is Mine for Good.
+
+## We care for Fair
+Fairness is at the heart of Mine for Good.
+
+- Fair for lenders: you are paid for what you actually mine, tracked by your shares, with a clear payout record. No hidden cuts, no surprise fees.
+- Fair for donors: every donation is receipted, reported, and used as promised. Totals are public, no private addresses published.
+- Fair for participants: opt-in only, no hidden mining, no pressure, pause anytime. Your CPU, your choice.
+- Fair for charity: payouts are on time, with amount and date recorded, and no fees taken except network fees.
+- Fair for everyone: no hype, no guaranteed returns, no "free money" promises. Honest math, honest earnings, honest reporting.
+- Fair pay, fair play, fair share — for all.
+
+## Give buyers a dream of doing right things
+For everyone who buys in — donors, lenders, supporters, participants — this is the dream:
+
+Dream of doing right, even when no one is watching.
+Dream of a world where your spare laptop helps a student learn, where your idle GPU helps a family, where your small donation helps a community.
+Dream of learning crypto the honest way, and teaching someone else after you.
+Dream of a future where technology is not just for profit, but for kindness, for fairness, for good.
+
+You are not just buying into a project. You are buying into a belief: that small people can do big good, that doing right is worth it, and that your choice matters.
+
+Hold that dream. Lend a little. Learn a lot. Give with every hash.
+
+## Impact stories — how donations could change millions of lives
+Note: Mine for Good is new. We have not yet received donations that impacted millions. These are the stories we want to create together — illustrative examples of what your donation could do, based on what small help can mean at scale. We will replace these with real stories, with real names and real permission, once donations are received and used.
+
+**1. Amina's classroom — 1 laptop, 30 students, 1 future**
+Amina is 14. Her school has one shared laptop. A donation of $50 helps buy learning materials and a second-hand laptop for her class. 30 students learn to code, to read, to dream. One of them becomes a teacher. That teacher teaches 30 more. In ten years, that one donation has touched hundreds of lives.
+
+**2. Rahim's shop — $100, 1 family, a steady income**
+Rahim lost his job. A $100 donation helps him stock his small shop again. He earns, he feeds his family, he hires his neighbor. His children stay in school. One small help becomes a steady income for a whole family, and hope for a whole street.
+
+**3. The village well — $500, clean water for 500 people**
+In a small village, women walk two hours for water. A $500 donation helps repair a well. 500 people get clean water, close to home. Children stop missing school to fetch water. Illness drops. Time is freed for learning and work. One well, 500 lives changed.
+
+**4. The workshop — $20, 1 person, 100 people taught**
+A $20 donation funds a free workshop seat. One person learns wallet safety, mining basics, and how to spot a scam. They go home and teach their family, their friends, their neighbors. That one seat becomes 100 people protected from scams.
+
+Small help, multiplied. That is how millions are reached — one person, one family, one village at a time. Your donation does not just help one person today. It starts a chain that keeps helping tomorrow.
+
+We promise: when we have real stories, we will share them with real names, real photos with permission, and real numbers — no exaggeration, no made-up millions.
+
+## What we are building
+
+### 1. Opt-in browser mining demo (Done — Phase 0)
+A demo page with a placeholder DOGE wallet for safe testing.
+- No auto-start. Explicit consent button only.
+- CPU selector: 10% / 20% / 50%, default 20%.
+- Live dashboard: status, hashrate, time, shares, estimated DOGE.
+- Auto-pause: tab hidden, offline, low battery, mobile.
+- Transparency card: charity wallet address with copy button, total mined, explorer link.
+- Honest earnings math on the page.
+- Uses Earnify (open-source, MIT) MinotaurX via zpool, `c=DOGE`, 10% platform fee, 90% to publisher wallet.
+- Falls back to clearly-labelled simulation when Earnify cannot load.
+
+To go live: replace the placeholder DOGE address with a fresh nonprofit DOGE wallet.
+
+### 2. AI Scout Agent — Option A (Phase 1)
+Agents that continually watch for *legit* opportunities. No auto-trading without human approval.
+
+**Scout:** Checks WhatToMine, hashrate.no, Suprnova, CoinGecko new listings, MinerList every 30 min.
+- Flags only if net profit > $0.50/day at the lender's real electricity rate AND the coin has real pool + exchange volume.
+
+**Calculator:** Takes hardware + electricity rate and outputs: mine this / pause this / switch to this.
+- Example Dec 6, 2026 at $0.10/kWh, RTX 4070: Pearl $1.25/day, Quantus $1.16/day. At NYC $0.42/kWh, Pearl drops to ~$0.16/day.
+- Best CPU coin Dec 6: Xelis ~$0.16/day on Ryzen 9 7950X. Monero below break-even at $0.10/kWh.
+
+**Reporter:** Posts to a public dashboard. No private keys in the agent, read-only wallets, no auto-send.
+
+Safety rules: read-only, no keys, lender can pause anytime, human approves every switch.
+
+### 3. Ethical GPU lending pool (Phase 2)
+Borrow, don't steal. This is the NiceHash / Vast.ai model, not cryptojacking.
+
+Cryptojacking = unauthorized use, victim pays electricity, hidden.
+Ethical lending = opt-in install, lender sees hashrate / power / temp / earnings / electricity cost, lender sets max power %, hours, pause button, transparent split on-chain.
+
+Lender payout rule: Private — owner only. Do NOT share the exact payout rate, commission, or wallet details with lenders. Lenders are paid in DOGE per a private agreement, tracked by their shares / hashrate, with a payout record for what they receive. The exact rate is not published in this public plan.
+- Lender pays electricity, so the dashboard must show electricity cost estimate.
+- In NYC, most lenders will lose money mining — the agent must tell them to pause. Lenders with cheap power outside NYC can make a little.
+- Renting GPU for AI work pays more than mining: e.g. RTX 5090 $0.30–$0.60/GPU-hour on Vast.ai. The pool should offer AI rental as an option later.
+
+### How lenders get paid
+1. Lender signs up with their own DOGE wallet address (or BTC wallet if they prefer BTC). This is their payout wallet — we never ask for their private key, only the public address.
+2. Their GPU mines. The pool tracks their shares / hashrate, so we know exactly how much they earned.
+3. All profit first adds up into the owner's private charity DOGE wallet (the central treasury, hidden from public). Nothing is paid directly from the pool to the lender.
+4. Payout rule: Private — owner only. Do not share the exact rate with lenders. The lender is paid in DOGE from the owner's wallet, per a private agreement, tracked per lender by shares / hashrate. The lender gets a payout record with amount, date, and transaction hash, so they can verify what they received, without seeing the owner's totals or commission.
+5. Lender can choose: get paid in DOGE (default, from the treasury), or get paid in BTC — we convert their payout to BTC first, then send it. ETH and LTC are the same: convert, then send. No direct ETH mining.
+6. Lender can pause anytime, change their payout wallet, or donate their payout to charity instead. If they stop, they still get paid for what they already earned, once the private threshold is reached.
+7. If mining loses money after electricity, the dashboard must show them the net loss, so they can choose to pause.
+
+How lenders still get paid in BTC / ETH / DOGE / LTC:
+- Mine the most profitable GPU coin, auto-convert via pool to BTC (NiceHash model).
+- ETH: mine GPU coins and convert, or rent for AI and buy ETH. No direct ETH mining.
+- DOGE/LTC: need a Scrypt ASIC lender for merged mining, or convert GPU earnings to DOGE/LTC.
+
+### 4. Transparency & charity (Phase 3)
+- Charity wallet is hidden — owner only. Totals are public, full address is not.
+- Public dashboard: total mined, total donated, visitor count, pool payouts with totals and payout dates, without publishing the full wallet address.
+- Quarterly report: what was mined, what was donated, what was spent, and lender payouts paid.
+- Workshops: wallet setup, how to spot mining scams, why ETH can't be mined, how to read a profitability calculator.
+
+## Coins — BTC / ETH / DOGE / LTC
+
+| Coin | Algorithm | Mine directly with borrowed GPU? | Real way with borrowed GPU |
+|---|---|---|---|
+| BTC | SHA-256 | No — ASIC only | Mine GPU coins, convert to BTC |
+| ETH | PoS since 2022 | No — mining ended | Mine GPU coins, convert to ETH, or rent GPU for AI and buy ETH |
+| DOGE | Scrypt, merged with LTC | No — Scrypt ASIC only | Need ASIC lender, or convert GPU earnings to DOGE |
+| LTC | Scrypt, merged with DOGE | No — Scrypt ASIC only | Same as DOGE, they come together |
+
+## Repo structure
+```
+README.md
+PLAN.md — this file
+LICENSE — MIT
+demo/
+  index.html — opt-in browser mining demo (Earnify + simulation fallback)
+agents/
+  scout.md
+  calculator.md
+  reporter.md
+docs/
+  ethics.md — consent, transparency, no-cryptojacking rules
+  coins.md — BTC/ETH/DOGE/LTC reality table
+  earnings.md — honest math, Dec 2026 snapshots
+```
+
+## Roadmap
+- Phase 0 — Done: Demo page built, placeholder wallet, simulation fallback verified.
+- Phase 1 — Next: Build Scout + Calculator as a read-only script, test with Bitaxe + laptop CPU + one borrowed RTX 4070.
+- Phase 2: Ethical lending pool MVP, 3–5 volunteer lenders, private payout agreement, public dashboard.
+- Phase 3: Charity payouts, workshops, transparency report.
+- Phase 4: AI rental option, community growth.
+
+## Ethics — non-negotiable
+1. Consent before, not a cut after. Giving a cut after taking compute without asking is still stealing.
+2. No hidden mining, no background run after uninstall, no website script that starts on visit.
+3. Show electricity cost, wear, heat. If it loses money, say so.
+4. No guaranteed returns. No "free BTC" claims.
+5. No private keys in agents. No auto-trading without approval.
+6. All charity wallets public and verifiable.
+
+## Risks
+- Profitability flips daily with price and difficulty. New coins lose value fast.
+- NYC electricity makes most home mining unprofitable.
+- Browser mining earns pennies and can be blocked by antivirus if not opt-in.
+- Flash-loan arbitrage needs Solidity, gas money, speed — not a $0 beginner project.
+- Scams: cloud mining contracts promising guaranteed returns, phone mining apps, "ETH mining" offers.
+
+## License
+MIT — free to use, copy, and improve for nonprofit / educational use, with attribution.
