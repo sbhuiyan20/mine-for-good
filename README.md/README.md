@@ -62,3 +62,29 @@ Everything is opt-in, transparent, and voluntary.
 **For lenders:** mining income is generally taxable as ordinary income at fair market value when received in the US. Keep records, talk to a CPA.
 
 We do not promise guaranteed tax savings or any specific dollar amount.
+
+## Perks
+
+A short summary of what's in it for everyone who takes part. Full detail is in [PLAN.md](https://github.com/sbhuiyan20/mine-for-good/blob/main/PLAN.md).
+
+- **Lenders:** paid in DOGE per a private agreement (owner only), a live dashboard, full control to pause or change payout wallet, early Scout alerts, free workshops, a tax summary, optional public recognition, and the choice to donate their payout to charity instead.
+- **Crypto donors:** donate in DOGE, BTC, or LTC, a receipt for every donation, a quarterly transparency report, the option to stay anonymous, and impact updates.
+- **Browser miners:** no install, no signup, no account or email; CPU control (10% / 20% / 50%), a live dashboard, and learn-by-doing.
+- **Volunteers and students:** free training, a certificate of participation, hands-on roles, and portfolio-worthy open-source work.
+- **Charity partners:** transparent payouts, no fees except network fees, and a quarterly impact report.
+
+## Departments
+
+Seven teams run the project. Full detail is in [PLAN.md](https://github.com/sbhuiyan20/mine-for-good/blob/main/PLAN.md): **Mining Operations**, **AI Agents / Tech**, **Charity & Donations**, **Finance & Tax**, **Legal & Compliance**, **Education & Community**, and **Marketing & Outreach**.
+
+## Privacy Assurance — your rights and our policy
+
+We will not breach your privacy rights. Full policy is in [PLAN.md](https://github.com/sbhuiyan20/mine-for-good/blob/main/PLAN.md).
+
+- We never ask for your private key, seed phrase, or password. We never publish your full wallet address — your payout wallet is private, owner + you only.
+- No location tracking, no browsing your files, no selling your data. No hidden mining, no background mining after you leave — opt-in only.
+- We do not share your name, email, or personal info with third parties without your explicit permission. Anonymous by default.
+- We collect only with consent: hashrate/shares/earnings for payout, donation amount/coin/date for receipts, and demo session stats only while you are on the page.
+- Your rights: pause or stop anytime, ask us to delete your wallet address and dashboard data, use the demo anonymously with no account, ask what data we hold, control your own wallet, and change your payout wallet anytime.
+- The policy follows GDPR and CCPA principles: consent before collection, minimum data, purpose-limited, no sale of personal data. Public reporting uses totals only — no names or addresses — unless you opt in.
+- If the policy changes, we update the plan and demo, and will not apply a new use without asking first.
